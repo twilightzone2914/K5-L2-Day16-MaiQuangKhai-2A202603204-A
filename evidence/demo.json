@@ -1,0 +1,17 @@
+{
+  "experiment_id": "day16-a-v2",
+  "run_at_utc": "2026-11-30T11:28:02.732808+00:00",
+  "command": "python scripts/demo.py --sample-id coco-000000356387",
+  "sample_id": "coco-000000356387",
+  "result": "passed",
+  "device": "cpu",
+  "full_image_predictions": 4,
+  "saved_predictions": 4,
+  "saved_predictions_match": true,
+  "inference_seconds": 10.297,
+  "image_sha256": "d728e357255116bacd64621f096aae8a7aacaa0c1588b40591b8758a0cc32485",
+  "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "selection_lock_sha256": "431a4fe6b704d52c4924788b4636a79b04bc762a882267fc29c3c4c922759d1f",
+  "output": "output/demo/coco-000000356387.jpg",
+  "comparison_rule": "One-to-one IoU >=0.999 and confidence difference <=0.001 against saved predictions."
+}

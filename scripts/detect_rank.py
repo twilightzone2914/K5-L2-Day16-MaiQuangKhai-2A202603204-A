@@ -22,6 +22,9 @@ def main():
         raise SystemExit("Protocol changed after dataset preparation.")
     if (ROOT / "evidence/selection_lock.json").exists():
         raise SystemExit("Selection already locked; do not overwrite after seeing verification.")
+    registration_path = ROOT / "evidence/protocol_registration.json"
+    if registration_path.exists() and read_json(registration_path)["config_sha256"] != digest(ROOT / "config/protocol.json"):
+        raise SystemExit("Protocol differs from the registered configuration.")
     metadata = read_json(ROOT / "evidence/image_metadata.json")
     weights = ROOT / "models" / cfg["model"]
     download(cfg["weights_url"], weights)
@@ -77,6 +80,8 @@ def main():
     })
     files = ["config/protocol.json", "data_manifest.csv", "evidence/image_metadata.json", "evidence/data_receipt.json",
              "evidence/baseline_selection.json", "evidence/proposed_selection.json", "evidence/proposed_ranking.csv", "evidence/predictions.json"]
+    if registration_path.exists():
+        files.append("evidence/protocol_registration.json")
     write_json(ROOT / "evidence/selection_lock.json", {
         "locked_at_utc": datetime.now(timezone.utc).isoformat(), "baseline": baseline, "proposed": proposed,
         "sha256": {name: digest(ROOT / name) for name in files},

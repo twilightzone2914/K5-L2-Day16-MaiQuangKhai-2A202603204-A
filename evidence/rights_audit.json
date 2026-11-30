@@ -1,0 +1,40 @@
+{
+  "responsible_person": "Nguyễn Gia Huy",
+  "checked_on": "2026-11-30",
+  "checked_at_utc": "2026-11-30T11:17:27.834659+00:00",
+  "method": "COCO image-license metadata validation and Flickr oEmbed attribution verification for shared examples.",
+  "images_checked_by_metadata": 180,
+  "image_license": "CC BY 2.0",
+  "image_license_id": 4,
+  "annotation_license": "CC BY 4.0",
+  "shared_examples_checked": [
+    {
+      "sample_id": "coco-000000356387",
+      "source_url": "https://www.flickr.com/photos/krossbow/3055048577/",
+      "author_name": "krossbow",
+      "author_url": "https://www.flickr.com/photos/krossbow/",
+      "credit_matches_record": true
+    },
+    {
+      "sample_id": "coco-000000063047",
+      "source_url": "https://www.flickr.com/photos/alexerde/823971263/",
+      "author_name": "DudeBeardGlasses Old Account",
+      "author_url": "https://www.flickr.com/photos/alexerde/",
+      "credit_matches_record": true
+    },
+    {
+      "sample_id": "coco-000000007281",
+      "source_url": "https://www.flickr.com/photos/kleche/5022207571/",
+      "author_name": "Phil_Heck",
+      "author_url": "https://www.flickr.com/photos/kleche/",
+      "credit_matches_record": true
+    }
+  ],
+  "references": [
+    "https://cocodataset.org/dataset/termsofuse.htm",
+    "https://creativecommons.org/licenses/by/2.0/"
+  ],
+  "manifest_sha256": "299267a98bfbf843548f151f6098ca1f3ac9f025210b98b255f7b9a0be00a38e",
+  "annotations_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "result": "passed"
+}

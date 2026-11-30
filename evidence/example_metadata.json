@@ -1,0 +1,60 @@
+{
+  "examples": [
+    {
+      "sample_id": "coco-000000356387",
+      "path": "evidence/examples/01-coco-000000356387.jpg",
+      "verified": true,
+      "missed_small_count": 9
+    },
+    {
+      "sample_id": "coco-000000063047",
+      "path": "evidence/examples/02-coco-000000063047.jpg",
+      "verified": false,
+      "missed_small_count": 0
+    },
+    {
+      "sample_id": "coco-000000007281",
+      "path": "evidence/examples/03-coco-000000007281.jpg",
+      "verified": true,
+      "missed_small_count": 3
+    }
+  ],
+  "credits": [
+    {
+      "title": "April in Paris 1999",
+      "author_name": "krossbow",
+      "author_url": "https://www.flickr.com/photos/krossbow/",
+      "web_page": "https://www.flickr.com/photos/krossbow/3055048577/",
+      "sample_id": "coco-000000356387",
+      "license_source": "COCO val2017 image metadata, license id=4",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "output": "evidence/examples/01-coco-000000356387.jpg"
+    },
+    {
+      "title": "365.040 - Domo Arrigato Walter's-San",
+      "author_name": "DudeBeardGlasses Old Account",
+      "author_url": "https://www.flickr.com/photos/alexerde/",
+      "web_page": "https://www.flickr.com/photos/alexerde/823971263/",
+      "sample_id": "coco-000000063047",
+      "license_source": "COCO val2017 image metadata, license id=4",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "output": "evidence/examples/02-coco-000000063047.jpg"
+    },
+    {
+      "title": "P1020024",
+      "author_name": "Phil_Heck",
+      "author_url": "https://www.flickr.com/photos/kleche/",
+      "web_page": "https://www.flickr.com/photos/kleche/5022207571/",
+      "sample_id": "coco-000000007281",
+      "license_source": "COCO val2017 image metadata, license id=4",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "output": "evidence/examples/03-coco-000000007281.jpg"
+    }
+  ],
+  "credit_lookup_failures": [
+    {
+      "sample_id": "coco-000000012120",
+      "error": "HTTPError"
+    }
+  ]
+}

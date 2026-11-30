@@ -10,6 +10,10 @@ YOLO11n pretrained COCO, toàn ảnh, `imgsz=640`, `conf=0.30`, NMS IoU=0.70, `r
 Tất cả cấu hình cụ thể nằm trong `config/protocol.json`; SHA256 trọng số ghi ở `evidence/environment.json`.
 Ngưỡng NMS IoU 0.70 khác ngưỡng xác minh IoU 0.50.
 
+## Kho ứng viên V2
+
+Tuyển COCO val2017 theo giấy phép CC BY 2.0 và sự hiện diện của ít nhất một annotation person không phải crowd, bbox có chiều rộng/cao dương. Áp dụng danh sách loại trừ 180 ID và dHash tại `config/excluded_images.json`. Lấy 20 dev + 160 pool bằng seed cố định. Kích thước người và lỗi bỏ sót không tham gia tuyển kho; bbox chi tiết không được đưa vào script xếp hạng.
+
 ## Điểm ưu tiên
 
 1. Chạy cùng detector trên toàn ảnh.

@@ -2,9 +2,9 @@
   "schema": "day16-codex-v1",
   "group_id": "2A202603215-2A202603204",
   "track": "A",
-  "status": "partial",
+  "status": "completed",
   "protocol": {
-    "pool": "COCO val2017: 160 images with CC BY 2.0 metadata; IDs fixed in evidence/image_metadata.json",
+    "pool": "160 COCO val2017 CC BY 2.0 images, each containing at least one valid non-crowd person annotation; fixed reference IDs excluded.",
     "evaluation_unit": "image",
     "baseline": {
       "name": "Uniform random sampling without replacement",
@@ -14,7 +14,7 @@
       "name": "Tile-only small-person disagreement: four overlapping 60% tiles, sum confidence, deterministic sample_id tie-break",
       "seed": null
     },
-    "split_rule": "20 dev and 160 pool with disjoint IDs; remove dHash distance <=6 across all retained images. Scene/session IDs unknown; scene independence not guaranteed. Dev used only for pipeline smoke check, no parameter tuning.",
+    "split_rule": "20 dev and 160 pool with disjoint IDs and dHash distance >6; exclude the predeclared reference IDs and near duplicates from config/excluded_images.json. Source scene/session IDs unknown. Population curated by person presence only, not small-person sizes or detector errors. Dev used for pipeline smoke check only.",
     "verification_rule": "YOLO11n pretrained, Ultralytics 8.4.215, imgsz=640, conf=0.30, NMS IoU=0.70, CPU FP32. Freeze both lists before reading pool GT. Greedy one-to-one match all non-crowd valid person GT to full-image person predictions at IoU>=0.50. Verify using COCO GT, not tile predictions. See config/protocol.json and weight hash in evidence/environment.json.",
     "k": 20,
     "target_failure": "An image contains at least one unmatched non-crowd person GT bbox with positive width and 0<height<32 pixels in the original image. One positive image counts once regardless of missed-person count."
