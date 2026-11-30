@@ -15,7 +15,7 @@
 
 ## Phân chia file
 
-Huy: `.gitignore`, `.gitattributes`, `docs/TEAM.md`, `scripts/prepare_data.py`, `scripts/evaluate.py`, `scripts/validate_submission.py`, `scripts/package_handoff.py`, tests, manifest, minh họa, baseline/xác minh/metrics và báo cáo README.
+Huy: `.gitignore`, `.gitattributes`, `docs/TEAM.md`, `scripts/prepare_data.py`, `scripts/evaluate.py`, `scripts/validate_submission.py`, tests, manifest, minh họa, baseline/xác minh/metrics và báo cáo README.
 
 Anh Khải: `config/protocol.json`, `requirements.txt`, `LICENSE`, `scripts/common.py`, `scripts/detect_rank.py`, `docs/PHUONG_PHAP.md`, `docs/CHAY_LAI.md`, `docs/THIRD_PARTY_NOTICES.md`, `submission.json` và các evidence do detector tạo: environment, predictions, proposed_ranking, proposed_selection, selection_lock.
 
