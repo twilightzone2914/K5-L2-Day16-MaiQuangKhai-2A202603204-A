@@ -1,0 +1,10 @@
+{
+  "result": "passed",
+  "manifest_rows": 180,
+  "selected_rows": 40,
+  "examples": 3,
+  "locked_files": 9,
+  "submission_status": "completed",
+  "report_sections": 6,
+  "scope": "CSV schema, dataset splits, locked-file integrity, metrics and report structure."
+}
