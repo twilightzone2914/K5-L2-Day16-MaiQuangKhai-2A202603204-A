@@ -1,0 +1,10 @@
+{
+  "config_sha256": "4a3343419f72b9a325006139a98a7eb40c07ca08c93c17ae70cf6d2a7b65d967",
+  "annotations_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "metadata_sha256": "e00fb78e62592ebbadbb57a48c760f2c8a6a397787483c6eb57f1d4a290ebbb1",
+  "dev_size": 20,
+  "pool_size": 160,
+  "eligible_metadata_count": 857,
+  "date": "2026-11-30",
+  "split_limit": "Disjoint image IDs and dHash distance >6 across retained images. Source scene/session IDs unknown; scene independence is not guaranteed."
+}
