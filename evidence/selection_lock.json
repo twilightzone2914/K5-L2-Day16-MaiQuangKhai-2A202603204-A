@@ -1,0 +1,68 @@
+{
+  "locked_at_utc": "2026-11-30T09:22:24.147048+00:00",
+  "baseline": [
+    "coco-000000345261",
+    "coco-000000448076",
+    "coco-000000459662",
+    "coco-000000227511",
+    "coco-000000401862",
+    "coco-000000183709",
+    "coco-000000410735",
+    "coco-000000001000",
+    "coco-000000398652",
+    "coco-000000211069",
+    "coco-000000191761",
+    "coco-000000179174",
+    "coco-000000001268",
+    "coco-000000236784",
+    "coco-000000266892",
+    "coco-000000301421",
+    "coco-000000099053",
+    "coco-000000563758",
+    "coco-000000274460",
+    "coco-000000006012"
+  ],
+  "proposed": [
+    "coco-000000266892",
+    "coco-000000570756",
+    "coco-000000183709",
+    "coco-000000280710",
+    "coco-000000051938",
+    "coco-000000301135",
+    "coco-000000000885",
+    "coco-000000274460",
+    "coco-000000521259",
+    "coco-000000204329",
+    "coco-000000352491",
+    "coco-000000314251",
+    "coco-000000511076",
+    "coco-000000217400",
+    "coco-000000479912",
+    "coco-000000111207",
+    "coco-000000553990",
+    "coco-000000179174",
+    "coco-000000119445",
+    "coco-000000521141"
+  ],
+  "sha256": {
+    "config/protocol.json": "4a3343419f72b9a325006139a98a7eb40c07ca08c93c17ae70cf6d2a7b65d967",
+    "data_manifest.csv": "042e46825d215ddf4f967d8baac6f91054a66afd9061b14ab01c72888dd7db64",
+    "evidence/image_metadata.json": "e00fb78e62592ebbadbb57a48c760f2c8a6a397787483c6eb57f1d4a290ebbb1",
+    "evidence/data_receipt.json": "e310443244b34111e551a3093ec0853add117389e5ba7303693ea80ffd7c3003",
+    "evidence/baseline_selection.json": "c6e2c81b4a2ab2f6c6fb3903ea1d982fda9faf879cf274828027bf6ba110f890",
+    "evidence/proposed_selection.json": "fa66c7c3d0f259c27598ba43addec26a470c4b369d654d59d9fd4a9b4e429373",
+    "evidence/proposed_ranking.csv": "d9394a34006e06faf91e4f74025fbc1c0456d99ebb525a1b26381770fb6aeec3",
+    "evidence/predictions.json": "428266641380d44c8f726763a68fad1f5dbe84ce3ad8cf70fb2c3471c19a938a"
+  },
+  "assertion": "No pool GT annotations loaded by this detector/ranking script. Both lists frozen before evaluator reads annotations.",
+  "metadata_revisions": [
+    {
+      "file": "data_manifest.csv",
+      "field": "rights_checked_by",
+      "previous_sha256": "f5726a2dbea22dbf74fbc8fb64c5e390fff11328ee66edc93cb6d16907081aa7",
+      "revised_sha256": "042e46825d215ddf4f967d8baac6f91054a66afd9061b14ab01c72888dd7db64",
+      "revised_at_utc": "2026-11-30T09:34:47.962515+00:00",
+      "scope": "Metadata label only; image IDs, splits, selections, predictions and verification results unchanged."
+    }
+  ]
+}
