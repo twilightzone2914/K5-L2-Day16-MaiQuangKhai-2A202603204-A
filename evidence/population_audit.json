@@ -1,0 +1,16 @@
+{
+  "experiment_id": "day16-a-v2",
+  "counted_after_selection_lock": true,
+  "roles": {
+    "dev": {
+      "total": 20,
+      "images_with_person_gt": 20,
+      "images_with_small_person_bbox": 9
+    },
+    "pool": {
+      "total": 160,
+      "images_with_person_gt": 160,
+      "images_with_small_person_bbox": 36
+    }
+  }
+}
