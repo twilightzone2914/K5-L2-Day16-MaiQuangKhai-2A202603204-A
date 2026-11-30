@@ -3,6 +3,7 @@
 *.csv -text whitespace=cr-at-eol
 *.md text eol=lf
 *.py text eol=lf
+*.html text eol=lf
 *.txt text eol=lf
 *.jpg binary
 *.zip binary
