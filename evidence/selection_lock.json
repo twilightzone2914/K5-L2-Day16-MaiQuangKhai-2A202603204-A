@@ -1,0 +1,93 @@
+{
+  "locked_at_utc": "2026-11-30T10:57:01.569992+00:00",
+  "baseline": [
+    "coco-000000356505",
+    "coco-000000441442",
+    "coco-000000455085",
+    "coco-000000270908",
+    "coco-000000392722",
+    "coco-000000213255",
+    "coco-000000414795",
+    "coco-000000007281",
+    "coco-000000382125",
+    "coco-000000248810",
+    "coco-000000229553",
+    "coco-000000206025",
+    "coco-000000008021",
+    "coco-000000290293",
+    "coco-000000303713",
+    "coco-000000341973",
+    "coco-000000161875",
+    "coco-000000571857",
+    "coco-000000306893",
+    "coco-000000012280"
+  ],
+  "proposed": [
+    "coco-000000356387",
+    "coco-000000012120",
+    "coco-000000374545",
+    "coco-000000063047",
+    "coco-000000151480",
+    "coco-000000014439",
+    "coco-000000013348",
+    "coco-000000303818",
+    "coco-000000392722",
+    "coco-000000229849",
+    "coco-000000484404",
+    "coco-000000577932",
+    "coco-000000176037",
+    "coco-000000469246",
+    "coco-000000064898",
+    "coco-000000516677",
+    "coco-000000423617",
+    "coco-000000252507",
+    "coco-000000457884",
+    "coco-000000203389"
+  ],
+  "sha256": {
+    "config/protocol.json": "6e3b8de632b2ada068869d03d064474fc9a8aa1a9c449cad6b53d3219b30826d",
+    "data_manifest.csv": "299267a98bfbf843548f151f6098ca1f3ac9f025210b98b255f7b9a0be00a38e",
+    "evidence/image_metadata.json": "36fe468a7494e05434746228314ffeab122aa3d247ebfa774975c1cfe2e47863",
+    "evidence/data_receipt.json": "0160ef561b77f2045cbf6bd21878092fff9039dce9196e5621b4cf4ab7d93857",
+    "evidence/baseline_selection.json": "63ae75f6556304206db6e1b5ef6345cce97973b09855fbd6e055830a66d39260",
+    "evidence/proposed_selection.json": "4bd75abbcb7ae656e6d4d13a21c667f2bc12a801b074b228c060d499649005b6",
+    "evidence/proposed_ranking.csv": "c3cbe9281e425c62800462983f2d434bd9141c0762baac10b314c757d4072101",
+    "evidence/predictions.json": "1d9649027d5e0db181581f8fc719ae8b147d6746b4dadd826f6fd8fa62947410",
+    "evidence/protocol_registration.json": "31a35c8ae3b2a524c00537d5f3213eec60e12dcc0d54df3e5fc4688ea1acfee9"
+  },
+  "assertion": "No pool GT annotations loaded by this detector/ranking script. Both lists frozen before evaluator reads annotations.",
+  "metadata_revisions": [
+    {
+      "file": "data_manifest.csv",
+      "fields": [
+        "rights_checked_by",
+        "rights_checked_on"
+      ],
+      "previous_sha256": "95299bfca30b85b07db51da9666ff02fb72de4125c7ada60220a6ace176bdcec",
+      "revised_sha256": "299267a98bfbf843548f151f6098ca1f3ac9f025210b98b255f7b9a0be00a38e",
+      "revised_at_utc": "2026-11-30T11:16:05.391975+00:00",
+      "scope": "Source/license-check responsibility metadata only; selected IDs, images, predictions and experimental results unchanged."
+    },
+    {
+      "file": "config/protocol.json",
+      "previous_sha256": "fbaa1d9619950a974f5451031e32d9391df9ef0f729ccd4a0fdbf78b7b7aa7af",
+      "revised_sha256": "6e3b8de632b2ada068869d03d064474fc9a8aa1a9c449cad6b53d3219b30826d",
+      "revised_at_utc": "2026-11-30T11:24:46.694500+00:00",
+      "scope": "File layout/reference metadata only; selected IDs, image content, detector predictions and results unchanged."
+    },
+    {
+      "file": "evidence/data_receipt.json",
+      "previous_sha256": "d81a671d8bbafc3969f9d9b1b8a6b3a7279cdfaacd2332409c7811d4fe209627",
+      "revised_sha256": "0160ef561b77f2045cbf6bd21878092fff9039dce9196e5621b4cf4ab7d93857",
+      "revised_at_utc": "2026-11-30T11:24:46.694500+00:00",
+      "scope": "File layout/reference metadata only; selected IDs, image content, detector predictions and results unchanged."
+    },
+    {
+      "file": "evidence/protocol_registration.json",
+      "previous_sha256": "7587c51059d76e0f2e0bfee9a3f910e641ea339b173103ce2be54cc377bbc67f",
+      "revised_sha256": "31a35c8ae3b2a524c00537d5f3213eec60e12dcc0d54df3e5fc4688ea1acfee9",
+      "revised_at_utc": "2026-11-30T11:24:46.694500+00:00",
+      "scope": "File layout/reference metadata only; selected IDs, image content, detector predictions and results unchanged."
+    }
+  ]
+}

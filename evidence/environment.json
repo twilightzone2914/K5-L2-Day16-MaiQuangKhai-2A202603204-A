@@ -1,0 +1,16 @@
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "device": "cpu",
+  "packages": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "ultralytics": "8.4.215",
+    "numpy": "2.3.3",
+    "Pillow": "11.3.0",
+    "requests": "2.32.5"
+  },
+  "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "inference_seconds": 60.171,
+  "note": "CPU FP32; four threads; no training or pool-label tuning."
+}
